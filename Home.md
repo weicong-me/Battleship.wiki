@@ -10,6 +10,6 @@ This wiki will contain the following pages:
 
 4. User interface
 
-5. Gameplay
+5. [Gameplay](https://github.com/weicong-me/Battleship/wiki/Gameplay)
 
 6. Assets
