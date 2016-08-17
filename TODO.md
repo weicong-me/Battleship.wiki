@@ -6,7 +6,7 @@ Home page
 
 [ASSIGNED] Overview of the gameplay page - Assigned to Anchit
 
-[ASSIGNED] Game screens and flow page - Assigned to Malith
+[ASSIGNED] Game screens and flow page - Assigned to Andrew
 
 [ASSIGNED] User Interface page - Assigned to Weicong
 
