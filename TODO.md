@@ -10,6 +10,6 @@ Home page
 
 [ASSIGNED] User Interface page - Assigned to Weicong
 
-[ASSIGNED] Gameplay page - Assigned to Andrew
+[ASSIGNED] Gameplay page - Assigned to Malith
 
 [ASSIGNED] Assets page - Assigned to Anchit
