@@ -1,9 +1,9 @@
 This game is designed and developed by four talent developers, and actually that are a team in the unit of SWE20001 Development Project 1: Tools and Practices (DP1). In the third lab, they started this amazing game design and development journey.
 
-* 100055958 Weicong Wang
+* Weicong Wang (100055958)
 
-* 100671040 Prabuddha Malith
+* Prabuddha Malith (100671040)
 
-* 100055709 Anchit Choudhary
+* Anchor Choudhary (100055709)
 
-* 9988416   Andrew Piubellini
+* Andrew Piubellini (9988416)
