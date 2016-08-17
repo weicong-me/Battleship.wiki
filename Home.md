@@ -13,3 +13,5 @@ This wiki will contain the following pages:
 5. [Gameplay](https://github.com/weicong-me/Battleship/wiki/Gameplay)
 
 6. Assets
+
+For a list of tasks that still need to be done regarding this Wiki, see the [TODO](https://github.com/weicong-me/Battleship/wiki/TODO) page.
