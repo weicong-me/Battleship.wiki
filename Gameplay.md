@@ -6,4 +6,5 @@ Types of ships-
 * Destroyer - size of 2
 * Cruiser - size of 1
 
-In the game play its played as a single player game between a person and the computer
+In the game play its played as a single player game between a person and the computer 
+The game uses 10 x 10 grid diagrams and the 
