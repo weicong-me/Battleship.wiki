@@ -16,4 +16,6 @@ This wiki will contain the following pages:
 
 7. [Pricing](https://github.com/weicong-me/Battleship/wiki/Pricing)
 
+For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
+
 For a list of tasks that still need to be done regarding this Wiki, see the [TODO](https://github.com/weicong-me/Battleship/wiki/TODO) page.
