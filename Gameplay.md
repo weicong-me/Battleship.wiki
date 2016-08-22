@@ -1,1 +1,3 @@
-This page is a stub.
+## Battleship Gameplay-
+# Rules
+

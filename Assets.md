@@ -1,8 +1,7 @@
 ##Images
 
 * A square box of 10x10 matrix size.
-* A "congratulations you won" written image for the user who won the game.
-* A "Sorry,better luck next time" written image for the user who lost the game.
+* Different types of ship images.
 
 ## Audio
  
