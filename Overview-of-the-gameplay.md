@@ -4,12 +4,12 @@ It is a game which is played between two players. It is a guessing game which co
 ***
 
 ## # Target Platform
-The platform which we are targeting is for computers and touchscreen mobiles because it is very convenient ti use in both 0f these devices.
+The platform which we are targeting is for computers and touchscreen mobiles because it is very convenient to use in both of these devices.
 
 ***
 
 ## # Visual Style
-It would be in 2D style
+It would be in 2D style.
 
 ***
 
