@@ -4,7 +4,7 @@ Home page
 
 [DONE] Team and Title Details page - Assigned to Weicong
 
-[ASSIGNED] Overview of the gameplay page - Assigned to Anchit
+[DONE] Overview of the gameplay page - Assigned to Anchit
 
 [ASSIGNED] Game screens and flow page - Assigned to Andrew
 
@@ -12,4 +12,6 @@ Home page
 
 [ASSIGNED] Gameplay page - Assigned to Malith
 
-[ASSIGNED] Assets page - Assigned to Anchit
+[DONE] Assets page - Assigned to Anchit
+
+[DONE] Pricing - Assigned to Weicong
