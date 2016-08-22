@@ -1,1 +1,1 @@
-![](interface/Battle Ship Interface)
+![](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png)
