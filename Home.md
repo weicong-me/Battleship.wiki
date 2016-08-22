@@ -14,4 +14,6 @@ This wiki will contain the following pages:
 
 6. [Assets](https://github.com/weicong-me/Battleship/wiki/Assets)
 
+7. [Pricing](https://github.com/weicong-me/Battleship/wiki/Pricing)
+
 For a list of tasks that still need to be done regarding this Wiki, see the [TODO](https://github.com/weicong-me/Battleship/wiki/TODO) page.
