@@ -1,3 +1,3 @@
-Battleship Gameplay-
-Rules
+## Battleship Gameplay-
+# Rules
 
