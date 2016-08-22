@@ -26,3 +26,7 @@ For every file uploaded to this Wiki, a URL should be placed on this page. That 
 [https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/22.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/22.png)
 [https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/23.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/23.png)
 [https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/24.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/screenshots/24.png)
+
+## User Interface mockups
+[https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png)
+[https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface%201.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface%201.png)
