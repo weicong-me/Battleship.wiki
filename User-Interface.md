@@ -4,9 +4,13 @@ The User Interface includes menu bar, status bar, battle field for two users (on
 
 ***
 
+## Launch Game
+
 ![](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png)
 
 ***
+
+## Battle Enemy
 
 First, when the game starts, it will have a selection section which allow user to select which mode they are going to play with.
 
