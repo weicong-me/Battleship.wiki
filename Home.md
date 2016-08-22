@@ -6,7 +6,7 @@ This wiki will contain the following pages:
 
 2. [Overview of the gameplay](https://github.com/weicong-me/Battleship/wiki/Overview-of-the-gameplay)
 
-3. Game screens and flow
+3. [Game screens and flow](https://github.com/weicong-me/Battleship/wiki/Game-screens-and-flow)
 
 4. User interface
 
