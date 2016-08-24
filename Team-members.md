@@ -13,3 +13,5 @@ This game is designed and developed by four talented developers, that are a team
 * Anchor Choudhary (100055709)
 
 * Andrew Piubellini (9988416)
+
+* Eric Vuong (2076810)
