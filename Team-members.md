@@ -10,7 +10,7 @@ This game is designed and developed by four talented developers, that are a team
 
 * Prabuddha Malith (100671040)
 
-* Anchor Choudhary (100055709)
+* Anchit Choudhary (100055709)
 
 * Andrew Piubellini (9988416)
 
