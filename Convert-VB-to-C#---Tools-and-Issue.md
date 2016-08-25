@@ -6,14 +6,6 @@ There are a number of ways to convert Visual Basic codes to C# code, according t
 
 ## Advantages and Limitations - ways of converting VB code to C# code
 
-![](***
-
-The User Interface includes a menu bar, status bar, battle field for two users (one user may be the computer in the single player mode) and difficulty level.
-
-***
-
-## Launch Game
-
 ![](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/resource-weicong/vb2csharp.png)
 
 ***)
