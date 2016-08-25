@@ -8,6 +8,8 @@ There are a number of ways to convert Visual Basic codes to C# code, according t
 
 ![](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/resource-weicong/vb2csharp.png)
 
+The Converted C# Code is here https://github.com/weicong-me/Battleship/tree/converted-csharp-code/src
+
 Download original file: https://raw.githubusercontent.com/wiki/weicong-me/Battleship/resource-weicong/vb2csharp.pdf
 
 ***
