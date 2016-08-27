@@ -19,4 +19,4 @@
 7. [Pricing](https://github.com/weicong-me/Battleship/wiki/Pricing)
 
 **Archive**
-* [Task 3.1](https://github.com/weicong-me/Battleship/wiki/Home)
+* [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
