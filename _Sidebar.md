@@ -3,6 +3,7 @@
 * [Home](https://github.com/weicong-me/Battleship/wiki/Home)
 
 **BattleShip**
+
 1. [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
 
 2. [Overview of the gameplay](https://github.com/weicong-me/Battleship/wiki/Overview-of-the-gameplay)
