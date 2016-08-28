@@ -7,11 +7,12 @@
 * [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 * [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 * [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
-* [Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
+
+**FAQ**
+* [Installing Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
 
 **Archive**
 * [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
-
   * [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
   * [Overview of the gameplay](https://github.com/weicong-me/Battleship/wiki/Overview-of-the-gameplay)
   * [Game screens and flow](https://github.com/weicong-me/Battleship/wiki/Game-screens-and-flow)
