@@ -4,17 +4,13 @@ This wiki will contain the following pages:
 
 1. [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
 
-2. [Overview of the gameplay](https://github.com/weicong-me/Battleship/wiki/Overview-of-the-gameplay)
+2. [Convert VB to C#](https://github.com/weicong-me/Battleship/wiki/Convert-VB-to-C%23---Tools-and-Issue)
 
-3. [Game screens and flow](https://github.com/weicong-me/Battleship/wiki/Game-screens-and-flow)
+3. [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 
-4. [User Interface](https://github.com/weicong-me/Battleship/wiki/User-Interface)
+4. [Battle Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 
-5. [Gameplay](https://github.com/weicong-me/Battleship/wiki/Gameplay)
-
-6. [Assets](https://github.com/weicong-me/Battleship/wiki/Assets)
-
-7. [Pricing](https://github.com/weicong-me/Battleship/wiki/Pricing)
+5. [Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
 
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
 
