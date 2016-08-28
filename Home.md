@@ -12,7 +12,7 @@ This wiki will contain the following pages:
 
 5. [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
 
-6. [Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
+6. [Installing Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
 
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
 
