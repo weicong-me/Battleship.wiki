@@ -8,9 +8,11 @@ This wiki will contain the following pages:
 
 3. [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 
-4. [Battle Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
+4. [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 
-5. [Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
+5. [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
+
+6. [Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
 
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
 
