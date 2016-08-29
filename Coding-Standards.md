@@ -1,7 +1,23 @@
 # Current Coding Conventions
+**Namespaces:** PascalCase
 
+**Types:** PascalCase
 
-# Microsoft's VB.NET Coding Conventions
+**Methods:** PascalCase
+
+**Properties:** PascalCase
+
+**Fields:** _PascalCasePrefixedWithUnderscore
+
+**Enum values:** PascalCase
+
+**Parameters:** camelCase
+
+**Constants:** UPPER_CASE
+
+**Indentation:** 4 spaces (not tabs\*)
+
+# Microsoft's Visual Basic .NET Coding Conventions
 **Namespaces:** PascalCase
 
 **Types:** PascalCase
@@ -14,13 +30,13 @@
 
 **Events:** PascalCase
 
-**Fields:** PascalCase
+**Fields:** Undefined
 
 **Enum values:** PascalCase
 
 **Parameters:** camelCase
 
-**Indentation:** 4 spaces (not tabs\*).
+**Indentation:** 4 spaces (not tabs\*)
 
 For more detailed information, see the sources below.
 
