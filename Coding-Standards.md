@@ -41,8 +41,9 @@
 For more detailed information, see the sources below.
 
 ## Sources
-* [Microsoft Visual Basic .NET Capitalization Conventions](https://msdn.microsoft.com/en-us/library/ms229043.aspx)
 * [Microsoft Visual Basic .NET Coding Conventions](https://msdn.microsoft.com/en-us/library/h63fsef3.aspx)
+* [Microsoft's .NET Framework Naming Guidelines](https://msdn.microsoft.com/en-us/library/ms229002.aspx)
+* [Microsoft .NET Framework Capitalization Conventions](https://msdn.microsoft.com/en-us/library/ms229043.aspx)
 
 
 # Microsoft's C# Coding Conventions
