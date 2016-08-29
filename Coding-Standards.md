@@ -82,7 +82,7 @@ For more detailed information, see the sources below.
 # Teams Standard Decision
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-# Tabulators vs Spaces
+# Horizontal Tabs vs Spaces
 Advanced text editors (like Notepad++, Sublime Text, gedit, pluma and Kate) allow you to configure the Tab key to behave in either of 2 ways:
 
 1. Insert a horizontal tab. This is a single character with a variable size.
