@@ -1,13 +1,15 @@
-## # VB.NET Standards
+# Current Coding Conventions
+
+# Microsoft's VB.NET Coding Conventions
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ***
 
 
-## # C# Standards
+# Microsoft's C# Coding Conventions
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ***
 
-## # Teams Standard Decision
+# Teams Standard Decision
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
