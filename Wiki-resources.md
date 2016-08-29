@@ -31,3 +31,6 @@ For every file uploaded to this Wiki, a URL should be placed on this page. That 
 [https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface.png)
 
 [https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface%201.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/interface/Battle%20Ship%20Interface%201.png)
+
+## Horizontal tabs vs spaces
+[https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/horizontal_tabs_vs_spaces/Kate.png](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/horizontal_tabs_vs_spaces/Kate.png)
