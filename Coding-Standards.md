@@ -91,3 +91,6 @@ Advanced text editors (like Notepad++, Sublime Text, gedit, pluma and Kate) allo
 The maximum length of horizontal tabs (e.g. 2, 4, 8, etc.) is determined by the text editor that is reading the file. As such, different users may see a different indentation on the same file, depending on how their text editor is configured.
 
 On the other hand, the maximum number of indentation spaces (e.g. 2, 4, 8, etc.) is determined by the text editor that is inserting the spaces. Once they are inserted, the number of spaces will not change when someone else views the file, so everyone will see the same indentation.
+
+The following screenshot illustrates these configuration options (in this case, the text editor is Kate):
+![Kate's Indentation options](https://raw.githubusercontent.com/wiki/weicong-me/Battleship/images/horizontal_tabs_vs_spaces/Kate.png)
