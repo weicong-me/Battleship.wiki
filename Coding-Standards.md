@@ -80,7 +80,7 @@ For more detailed information, see the sources below.
 * [Microsoft .NET Framework Capitalization Conventions](https://msdn.microsoft.com/en-us/library/ms229043.aspx)
 
 # Teams Standard Decision
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+This will be decided during our meeting on 2016-08-31 (Wednesday).
 
 # Horizontal Tabs vs Spaces
 Advanced text editors (like Notepad++, Sublime Text, gedit, pluma and Kate) allow you to configure the Tab key to behave in either of 2 ways:
