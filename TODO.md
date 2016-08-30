@@ -17,3 +17,5 @@ This page is for listing tasks that need to be done regarding the Wiki. It is **
 [DONE] Pricing - Assigned to Weicong
 
 [DONE] Wiki resources page - Assigned to Andrew
+
+[DONE] Custom Sidebar - Assigned to Eric
