@@ -7,6 +7,7 @@
 * [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 * [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 * [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
+* [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
 **FAQ**
 * [Installing Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
@@ -20,3 +21,4 @@
   * [Gameplay](https://github.com/weicong-me/Battleship/wiki/Gameplay)
   * [Assets](https://github.com/weicong-me/Battleship/wiki/Assets)
   * [Pricing](https://github.com/weicong-me/Battleship/wiki/Pricing)
+  * [TODO](https://github.com/weicong-me/Battleship/wiki/TODO)
