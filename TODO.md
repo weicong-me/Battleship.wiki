@@ -1,8 +1,8 @@
 This page is for listing tasks that need to be done regarding the Wiki. It is **not** for listing tasks that need to be done regarding the game itself (those should be listed in separate Wiki pages).
 
-[DONE] Home page
+[DONE] Home page - Eric
 
-[DONE] Team and Title Details page - Assigned to Weicong
+[DONE] Team and Title Details page - Assigned to Eric
 
 [DONE] Overview of the gameplay page - Assigned to Anchit
 
