@@ -10,7 +10,7 @@
 * [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
 **FAQ**
-* [Installing Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
+* [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
 
 **Archive**
 * [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
