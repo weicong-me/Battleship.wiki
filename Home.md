@@ -14,6 +14,6 @@ This wiki will contain the following pages:
 
 6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
-7. [Installing Swingame on Linux](https://github.com/weicong-me/Battleship/wiki/Swingame-in-Linux)
+7. [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
 
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
