@@ -8,7 +8,7 @@ This page is for listing tasks that need to be done regarding the Wiki. It is **
 
 [DONE] Game screens and flow page - Assigned to Andrew
 
-[ASSIGNED] User Interface page - Assigned to Weicong
+[DONE] User Interface page - Assigned to Weicong
 
 [DONE] Gameplay page - Assigned to Malith
 
