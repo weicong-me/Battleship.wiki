@@ -10,7 +10,7 @@ This wiki will contain the following pages:
 
 4. [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 
-5. [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
+5. [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 
 6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
