@@ -6,7 +6,7 @@
 * [Convert VB to C#](https://github.com/weicong-me/Battleship/wiki/Convert-VB-to-C%23---Tools-and-Issue)
 * [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 * [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
-* [Used Resources](https://github.com/weicong-me/Battleship/wiki/Used-Resources)
+* [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 * [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
 **FAQ**
