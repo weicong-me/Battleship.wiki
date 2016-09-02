@@ -16,11 +16,14 @@ This wiki will contain the following pages:
 
 6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
-7. [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
-
 
 # Converting VB.NET code to C#
 1. [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
+
+# FAQ
+1. [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
+
+2. [Using Toggl](https://github.com/weicong-me/Battleship/wiki/Using-Toggl)
 
 # Indexes
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
