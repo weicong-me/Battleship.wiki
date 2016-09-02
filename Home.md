@@ -2,6 +2,8 @@ Welcome to the Battleship wiki!
 
 This wiki will contain the following pages:
 
+# Initial documentation
+
 1. [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
 
 2. [Convert VB to C#](https://github.com/weicong-me/Battleship/wiki/Convert-VB-to-C%23---Tools-and-Issue)
@@ -16,4 +18,9 @@ This wiki will contain the following pages:
 
 7. [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
 
+
+# Converting VB.NET code to C#
+1. [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
+
+# Indexes
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
