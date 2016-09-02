@@ -12,6 +12,7 @@
 
 **FAQ**
 * [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
+* [Using Toggl](https://github.com/weicong-me/Battleship/wiki/Using-Toggl)
 
 **Archive**
 * [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
