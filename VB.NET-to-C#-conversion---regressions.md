@@ -13,7 +13,7 @@ VB.NET has a programming paradigm called a "Module", which mostly equates to a s
 
 As far as I can tell, there is one major difference between a Module and a static class. Members of a VB.NET public Module can be accessed without the use of qualifications (e.g. no need to refer to "GameController.AddNewState"; just "AddNewState" is fine), even without an "Imports" statement. On the other hand, members of a C# public static class must be referred to with the appropriate qualification (e.g. "AddNewState" is not enough; you must refer to "GameController.AddNewState"), unless an appropriate "using" statement is in effect.
 
-In the VB.NET version of our project, most of the files in the root of the "src" folder (but not the files in the "src/Model" folder) contain a Module. The code conversion tool (Microsoft's Convert add-in for Visual Studio) converted each Module to a class.
+In the VB.NET version of our project, most of the files in the root of the "src" folder (but not the files in the "src/Model" folder) contain a Module. The code conversion tool (Microsoft's Convert add-in for Visual Studio) converted each Module to a class (as in a regular class, not a static class).
 
 As such, it will be complicated to get the converted C# code to compile. For each class that was formerly a VB.NET module, we would need to make the class static, make all of its public members static, and either:
 
