@@ -18,7 +18,9 @@ As such, it will be complicated to get the converted C# code to compile. For eac
 2. For each file, add a "using" statement for each static class the file makes use of. This would be a quick-and-dirty hack that should get the project to compile for now, but it would violate the Object-Oriented principle of encapsulation. It would create a long-term problem: we would need to ensure that members we add to any class in the project do not have the same name as a member of one of the static classes.
 
 ## RESOLVED
-The following is a list of fixes I applied to the "fix-code-conversion-regressions" branch. TODO: Write a proper description of these changes.
+The following is a list of fixes I applied to the "fix-code-conversion-regressions" branch.
+
+These fixes all relate either to case sensitivity (VB.NET is case insensitive, whereas C# is not), or to differences in the qualification requirements in VB.NET and C#.
 
 * In "src/Model/SeaGrid.cs": Changed "event EventHandler ISeaGrid.Changed" to "event EventHandler Changed"
 * In "src/Model/SeaGridAdapter.cs": Changed "event EventHandler ISeaGrid.Changed" to "event EventHandler Changed"
