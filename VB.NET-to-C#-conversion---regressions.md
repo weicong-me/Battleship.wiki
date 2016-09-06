@@ -6,6 +6,7 @@ Using the automatic VB.NET to C# code conversion tool (Microsoft's "Convert" add
 * [RESOLVED] and mark whether you have fixed them ("RESOLVED") or not ("UNRESOLVED")
 
 ## UNRESOLVED
+### Module to class conversion
 VB.NET has a programming paradigm called a "Module", which mostly equates to a static class in C#. See the following references:
 * [Information about the VB.NET "Module" paradigm](https://msdn.microsoft.com/en-us/library/aaxss7da.aspx)
 * [Information about the C# "static class" paradigm](https://msdn.microsoft.com/en-AU/library/79b3xss3.aspx)
