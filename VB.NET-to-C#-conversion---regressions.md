@@ -7,9 +7,9 @@ Using the automatic VB.NET to C# code conversion tool (Microsoft's "Convert" add
 
 ## UNRESOLVED
 ### Module to class conversion
-VB.NET has a programming paradigm called a "Module", which mostly equates to a static class in C#. See the following references:
-* [Information about the VB.NET "Module" paradigm](https://msdn.microsoft.com/en-us/library/aaxss7da.aspx)
-* [Information about the C# "static class" paradigm](https://msdn.microsoft.com/en-AU/library/79b3xss3.aspx)
+VB.NET has a programming construct called a "Module", which mostly equates to a static class in C#. See the following references:
+* [Information about the VB.NET "Module" construct](https://msdn.microsoft.com/en-us/library/aaxss7da.aspx)
+* [Information about the C# "static class" construct](https://msdn.microsoft.com/en-AU/library/79b3xss3.aspx)
 * [Source for my claim that a Module and a static class are mostly equivalent](https://social.msdn.microsoft.com/Forums/en-US/aa2427e3-a57f-4c38-adb9-0496d7e3eb9a/static-class-equivalent-in-vbnet?forum=vblanguage)
 
 As far as I can tell, there is one major difference between a Module and a static class. Members of a VB.NET public Module can be accessed without the use of qualifications (e.g. no need to refer to "GameController.AddNewState"; just "AddNewState" is fine), even without an "Imports" statement. On the other hand, members of a C# public static class must be referred to with the appropriate qualification (e.g. "AddNewState" is not enough; you must refer to "GameController.AddNewState"), unless an appropriate "using" statement is in effect.
