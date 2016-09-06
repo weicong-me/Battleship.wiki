@@ -69,17 +69,21 @@
  * HitTiles = Locations due to attack results.
 
 * SeaGridAdapter
- * Test
+ * This allows for change in the sea grid. When a ship is present it changes the status of the tile.
+ * If a ship is deployed and is valid, the sea grid remembers its location and marks sea to ship.
 
 * Ship
- * Test
+ * All the ship details, such as name, size, hits taken, deployed, destroyed.
+ * Direction = If the ship is deployed UpDown or LeftRight.
+ * Size = Size of the ship, if its a submarine, Carrier etc.
+ * Hits = Number of hits before destroyed, used with Size.
 
 * ShipName
  * Code here is a enumeration that names all the ships in the game. Returns a value set to label the used ship.
  * There are 6 types: None, Tug, Submarine, Destroyer, Battleship, AircraftCarrier.
 
 * Tile
- * Test
+ * Tile knows the location on the grid, if there is a ship, or if a tile is shot.
 
 * TileView
  * Code here is a enumeration that is visable for the Tile.
