@@ -1,10 +1,6 @@
 # Regressions and their status
 Using the automatic VB.NET to C# code conversion tool (Microsoft's "Convert" add-in for Visual Studio) created the following regressions (a.k.a. new bugs) in the Battleship project:
 
-## RESOLVED
-* [UNRESOLVED] List the regressions here
-* [RESOLVED] and mark whether you have fixed them ("RESOLVED") or not ("UNRESOLVED")
-
 ## UNRESOLVED
 ### Module to class conversion
 VB.NET has a programming construct called a "Module", which mostly equates to a static class in C#. See the following references:
@@ -20,3 +16,36 @@ As such, it will be complicated to get the converted C# code to compile. For eac
 
 1. Change every reference to those members throughout the entire project to refer to the fully qualified name. This would be a lot of work, and is more than I can do in one night.
 2. For each file, add a "using" statement for each static class the file makes use of. This would be a quick-and-dirty hack that should get the project to compile for now, but it would violate the Object-Oriented principle of encapsulation. It would create a long-term problem: we would need to ensure that members we add to any class in the project do not have the same name as a member of one of the static classes.
+
+## RESOLVED
+The following is a list of fixes I applied to the "fix-code-conversion-regressions" branch. TODO: Write a proper description of these changes.
+
+* In "src/Model/SeaGrid.cs": Changed "event EventHandler ISeaGrid.Changed" to "event EventHandler Changed"
+* In "src/Model/SeaGridAdapter.cs": Changed "event EventHandler ISeaGrid.Changed" to "event EventHandler Changed"
+* In "src/Model/SeaGridAdapter.cs": Changed '#Region "ISeaGrid Members"' to '#region "ISeaGrid Members"'
+* In "src/Model/SeaGridAdapter.cs": Changed '#End Region "ISeaGrid Members"' to '#endregion "ISeaGrid Members"'
+* In "src/HighScoreController.cs": Added "using System;"
+* In "src/Model/Player.cs": Added "using System.Collections.Generic;"
+* In "src/GameController.cs": Added "using System.Collections.Generic;"
+* In "src/GameController.cs": Added "using System;"
+* In "src/HighScoreController.cs": Changed "public int System.IComparable.CompareTo(object obj)" to "public int CompareTo(object obj)"
+* In "src/HighScoreController.cs": Added "using System.Collections.Generic;"
+* In "src/UtilityFunctions.cs": Added "using SwinGameSDK;"
+* In "src/UtilityFunctions.cs": Added "using System.Collections.Generic;"
+* In "src/Model/Player.cs": Changed "public IEnumerator<Ship> IEnumerable<Ship>.GetShipEnumerator()" to "public IEnumerator<Ship> GetShipEnumerator()"
+* In "src/Model/Player.cs": Changed "public IEnumerator IEnumerable.GetEnumerator()" to "public IEnumerator<Ship> GetEnumerator()"
+* In "src/Model/Player.cs": Added "using System;"
+* In "src/Model/AIHardPlayer.cs" Added "using System.Collections.Generic;"
+* In "src/Model/AIMediumPlayer.cs": Added "using System.Collections.Generic;"
+* In "src/Model/SeaGrid.cs": Changed "public TileView ISeaGrid.Item {" to "public TileView Item {"
+* In "src/Model/SeaGrid.cs": Changed "public AttackResult ISeaGrid.HitTile(int row, int col)" to "public AttackResult HitTile(int row, int col)"
+* In "src/Model/SeaGrid.cs": Added "using System.Collections.Generic;"
+* In "src/Model/SeaGrid.cs": Added "using System;"
+* In "src/Model/SeaGridAdapter.cs": Changed "public TileView ISeaGrid.Item {" to "public TileView Item {"
+* In "src/Model/SeaGridAdapter.cs": Changed "public int ISeaGrid.Width {" to "public int Width {"
+* In "src/Model/SeaGridAdapter.cs": Changed "public int ISeaGrid.Height {" to "public int Height {"
+* In "src/Model/SeaGridAdapter.cs": Changed "public AttackResult ISeaGrid.HitTile(int row, int col)" to "public AttackResult HitTile(int row, int col)"
+* In "src/Model/SeaGridAdapter.cs": Added "using System"
+* In "src/Model/Ship.cs": Added "using System.Collections.Generic;"
+* In "src/DeploymentController.cs": Replaced all occurences of "VK_" with "vk_"
+* In "src/DeploymentController.cs": Replaced an occurence of "vk_R" with "vk_r"
