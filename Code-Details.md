@@ -5,10 +5,15 @@
 
 ***
 #src/Model Folder
-Some
+
 
 * AIHardPlayer
- * Test
+ * One of the types of player options, and turns up the difficulty
+ * In this mode the AI knows the direction of the shop when it hits a target.
+ * It will try to destroy the ship around it once its known by the AI.
+ * Target class = Target allows AI the know some information like the source of a shot target (size of ship).
+ * AIStates = AI searching for the ship, or attacking.
+ * Coordinates = AI knowing generating/remembering the coordinates, targets coordinates if hit.
 
 * AllMediumPlayer
  * Test
@@ -31,7 +36,11 @@ Some
  * There are 2 options: Left to Right, Up to Down.
 
 * ISeaGrid
- * Test
+ * Code here gives the interface for the basic grid of the game.
+ * Width and Height = values are taken to set up the grid.
+ * EventHandler = gives access to the rows and checks for any changes.
+ * TileView Item = values are taken to indicate if any tiles are shot during game.
+ * AttackResult = tells us when a certain row/column is hit.
 
 * Player
  * Test
