@@ -16,14 +16,16 @@
  * Coordinates = AI knowing generating/remembering the coordinates, targets coordinates if hit.
 
 * AllMediumPlayer
- * Test
+ * 
+ * Similar to AIHardPlayer, but the AI is less smart, most code are generally the same.
 
 * AIOption
  * Code here is a enumeration giving the player the option to choose AI difficulty
  * 3 options available: Easy, Medium, Hard
 
 * AIPlayer
- * Test
+ * AIPlayer is the parent class which collects most data used for AIHard and AIMedium.
+ * Row, Column = Location is stored
 
 * AttackResult
  * Test
