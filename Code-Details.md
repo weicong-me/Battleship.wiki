@@ -16,7 +16,6 @@
  * Coordinates = AI knowing generating/remembering the coordinates, targets coordinates if hit.
 
 * AllMediumPlayer
- * 
  * Similar to AIHardPlayer, but the AI is less smart, most code are generally the same.
 
 * AIOption
@@ -26,12 +25,17 @@
 * AIPlayer
  * AIPlayer is the parent class which collects most data used for AIHard and AIMedium.
  * Row, Column = Location is stored
+ * Processes shots
 
 * AttackResult
- * Test
+ * Gives the result after a shot has been made.
+ * Receives the locations, shot, ship values.
 
 * BattleShipsGame
- * Test
+ * This code controls a big part of the game, it adds 2 players and makes sure all ships are deployed before starting.
+ * It allows players to shoot, swap turns, and check if player ships are destroyed.
+ * AddDeployedPlayer = Adds both players.
+ * AttackResult = Checks attack and swaps turn to next player.
 
 * Direction
  * Code here is a enumeration that gives the direction the ship is allowed to be oriented.
@@ -45,7 +49,10 @@
  * AttackResult = tells us when a certain row/column is hit.
 
 * Player
- * Test
+ * While the player has its own grid _PlayerGrid, this checks all player related moves.
+ * Misses = checks if an attack missed.
+ * SeaGrid = Checks ship locations.
+ * Other code include, attacking, ships status(destroyed), enemy shots.
 
 * ResultOfAttack
  * Code here is a enumeration that is returns result of an attack.
@@ -57,7 +64,9 @@
  * GameOver = The player killed all the opponents ship.
 
 * SeaGrid
- * Test
+ * A grid where ships are deployed, this code is only used for ISeaGrid via SeaGridAdapter.
+ * Checks deployment validity, number of hit locations, destroyed ships, ship locations.
+ * HitTiles = Locations due to attack results.
 
 * SeaGridAdapter
  * Test
