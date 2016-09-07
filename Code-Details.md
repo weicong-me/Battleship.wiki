@@ -1,7 +1,20 @@
 # src Folder
 
-* Test
- * Test
+* Deploymentcontroller.vb- It controls the player actions during the deployment phase. The height, size and width of the ships are specified. Used to take commands from the player’s keyboard. Also makes the whole square matrix of the game.
+* Discoverycontroller.vb - It attacks the position of the mouse which is over the square. This program also has code which helps to switch the turn of attacking between player and computer.
+* EndingGamecontroller.vb – It manages the interaction after the end of the game. For example showing text “winner” or “You Lose” with sound as well. If the player wins, it prompts for the player name (three letter). It then passes the name with the score to the scoreboard.
+* Gamecontroller.vb – It is responsible for controlling the game. If the player exits the main menu the game is over. It manages user input and current state of the game. It is responsible for starting the game and allows the player to set the difficulty level. It returns the current state of the game i.e. which screen is currently being used. User can start a new game, view settings, high scores. It stops the old game when it is finished and creates a new game.
+* Gamelogic.vb – It opens a new graphics window. It loads resources (images, music etc.) and handles if the game is quitted. It frees resources and closes audio at the end of the program or the application is executed.
+* Gameresources.vb- it loads the background, fonts, the ships (i.e. all the images) including animation such as error, hit, sink, siren, miss, winner, loose. It loads the background music as well.
+* Gamestate.vb- it controls the action and view displayed to the player. For ex player is viewing the main screen, player is viewing the play screen.
+* Highscorecontroller.vb- It controls displaying and controlling high score data. Allows the scores to be compared to facilitate sorting. It loads the score from the high score text file. It saves the scores back to high score text files. Once the program is executes the user saves scores are erased.
+* Menucontrolller.vb- It handles the drawing and user interaction. So the game controller calls the menu controller.
+* Utilityfunctions.vb- it includes number of utility methods like it determines if the mouse is in the given rectangle.
+
+
+
+
+
 
 ***
 #src/Model Folder
