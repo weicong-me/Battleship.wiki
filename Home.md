@@ -29,5 +29,7 @@ This wiki will contain the following pages:
 
 3. [Code Details/Unused Code](https://github.com/weicong-me/Battleship/wiki/Code-Details)
 
+4. [XML Documentation](https://github.com/weicong-me/Battleship/wiki/XML-Documentation)
+
 # Indexes
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
