@@ -9,6 +9,7 @@
 * [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 * [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUG,-FIXME,-TODO-in-Battleship)
 * [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
+* [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
 
 **FAQ**
 * [Using SwinGame on Linux](https://github.com/weicong-me/Battleship/wiki/Using-SwinGame-on-Linux)
