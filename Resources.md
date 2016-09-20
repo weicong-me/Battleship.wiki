@@ -1,4 +1,4 @@
-__## Resources in use
+#  Resources in use
 
 * animation
 * 	startup.txt - entering animation
@@ -45,7 +45,7 @@ __## Resources in use
 * highscore - stores the highest scores of each player 
 
 
-* Resources not in use
+#  Resources not in use
 
 * animation
 * 	splash.txt 
