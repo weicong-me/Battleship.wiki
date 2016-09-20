@@ -16,6 +16,8 @@ This wiki will contain the following pages:
 
 6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
 
+7. [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
+
 
 # Converting VB.NET code to C♯ 
 1. [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
