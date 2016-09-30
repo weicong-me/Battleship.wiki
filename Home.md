@@ -18,6 +18,8 @@ This wiki will contain the following pages:
 
 7. [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
 
+8. [Unit Test List](https://github.com/weicong-me/Battleship/wiki/Unit-Test-List)
+
 
 # Converting VB.NET code to C♯ 
 1. [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
