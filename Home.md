@@ -14,7 +14,7 @@ This wiki will contain the following pages:
 
 5. [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 
-6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUGS)
+6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUG,-FIXME,-TODO-in-Battleship)
 
 7. [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
 
