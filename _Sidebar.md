@@ -17,6 +17,7 @@
 * [Using Toggl](https://github.com/weicong-me/Battleship/wiki/Using-Toggl)
 * [Code Details/Unused Code](https://github.com/weicong-me/Battleship/wiki/Code-Details)
 * [XML Documentation](https://github.com/weicong-me/Battleship/wiki/XML-Documentation)
+* [How to code File Input and Output](https://github.com/weicong-me/Battleship/wiki/How-to-code-File-Input-and-Output)
 
 **Archive**
 * [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
