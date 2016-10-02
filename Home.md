@@ -33,5 +33,7 @@ This wiki will contain the following pages:
 
 4. [XML Documentation](https://github.com/weicong-me/Battleship/wiki/XML-Documentation)
 
+5. [How to code File Input and Output](https://github.com/weicong-me/Battleship/wiki/How-to-code-File-Input-and-Output)
+
 # Indexes
 For an index of all the files uploaded to this Wiki (e.g. images), see the [Wiki resources](https://github.com/weicong-me/Battleship/wiki/Wiki-resources) page.
