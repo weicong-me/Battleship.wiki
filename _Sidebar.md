@@ -5,7 +5,6 @@
 * [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
 * [Convert VB to C#](https://github.com/weicong-me/Battleship/wiki/Convert-VB-to-C%23---Tools-and-Issue)
 * [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
-* [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
 * [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 * [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUG,-FIXME,-TODO-in-Battleship)
 * [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
