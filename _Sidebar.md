@@ -21,6 +21,7 @@
 **Archive**
 * [Task 3.1](https://github.com/weicong-me/Battleship/wiki/3.1-Home)
   * [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
+  * [VB.NET to C# conversion regressions](https://github.com/weicong-me/Battleship/wiki/VB.NET-to-C%23-conversion---regressions)
   * [Overview of the gameplay](https://github.com/weicong-me/Battleship/wiki/Overview-of-the-gameplay)
   * [Game screens and flow](https://github.com/weicong-me/Battleship/wiki/Game-screens-and-flow)
   * [User Interface](https://github.com/weicong-me/Battleship/wiki/User-Interface)
