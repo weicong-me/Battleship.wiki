@@ -44,6 +44,7 @@ sudo ./build.sh -i
 
 ### For distributions that use “su” (e.g. Mageia):
 su root
+
 ./build.sh -i
 
 ## Conclusion
