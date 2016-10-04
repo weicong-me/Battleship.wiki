@@ -10,13 +10,11 @@ This wiki will contain the following pages:
 
 3. [Coding Standard](https://github.com/weicong-me/Battleship/wiki/Coding-Standards)
 
-4. [Battleship Features](https://github.com/weicong-me/Battleship/wiki/Battleship-Features)
+4. [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
 
-5. [Functional Issues](https://github.com/weicong-me/Battleship/wiki/Functional-Issues)
+5. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUG,-FIXME,-TODO-in-Battleship)
 
-6. [TODO, BUG and FIXME](https://github.com/weicong-me/Battleship/wiki/BUG,-FIXME,-TODO-in-Battleship)
-
-7. [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
+6. [Extension Ideas](https://github.com/weicong-me/Battleship/wiki/Extension-Ideas)
 
 8. [Unit Test List](https://github.com/weicong-me/Battleship/wiki/Unit-Test-List)
 
