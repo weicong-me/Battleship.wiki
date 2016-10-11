@@ -1,6 +1,6 @@
 * In "src/UnitTests/ResourcesTests.cs":
- * TestResourcesDirectory
- * TestResourcesHighscores
- * TestResourcesDeploy
+ * **TestResourcesDirectory** - tests for the presence of "<CURRENT_DIRECTORY>/Resources"
+ * **TestResourcesHighscores** - tests for the presence of "<CURRENT_DIRECTORY>/Resources/highscores.txt"
+ * **TestResourcesDeploy** - tests for the presence of "<CURRENT_DIRECTORY>/Resources/images/deploy.jpg"
 
 ***
