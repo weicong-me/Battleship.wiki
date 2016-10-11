@@ -1,7 +1,7 @@
 ## Ideas to improve project
 
 * High score page with top 10.
- * On the page with top players need to display the actual scores, this could previously only be viewed after you finish a game.
+ * Upon winning a game and achieving a high score, need to display the other players on the high score list (this could previously only be viewed after you finish a game, by selecting "SCORES" from the main menu).
  * A page with top players and scores would be good.
 
 * Implement 'menu' button
