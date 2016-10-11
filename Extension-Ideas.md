@@ -4,9 +4,9 @@
  * Upon winning a game and achieving a high score, need to display the other players on the high score list (this could previously only be viewed after you finish a game, by selecting "SCORES" from the main menu).
  * A page with top players and scores would be good.
 
-* Implement 'menu' button
- * Create an image of a pause button and implement it
- * Should work like pressing escape button
+* [DONE] Implement 'menu' button
+ * [DONE] Create an image of a pause button and implement it
+ * [DONE] Should work like pressing escape button
 
 * Better hud design?
 
