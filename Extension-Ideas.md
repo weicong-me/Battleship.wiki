@@ -9,10 +9,11 @@
  * [DONE] Should work like pressing escape button
 
 * Better hud design?
+* Add the missing sound file.
 
 ***
 
 ## Project we going to use.
 * High-score page.
 * Pause button.
-* More decisions pending.
+* Downloaded from http://soundbible.com/1494-Fire-Trucks-Sirens-2.html(attribution3.0)
