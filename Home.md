@@ -2,7 +2,12 @@ Welcome to the Battleship wiki!
 
 This wiki will contain the following pages:
 
+***
+
 ### **Please check README.md file to get game running properly**
+
+***
+
 
 # Initial documentation
 
