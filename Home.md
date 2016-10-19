@@ -2,6 +2,8 @@ Welcome to the Battleship wiki!
 
 This wiki will contain the following pages:
 
+### **Please check README.md file to get game running properly**
+
 # Initial documentation
 
 1. [Team and Title Details](https://github.com/weicong-me/Battleship/wiki/Team-members)
